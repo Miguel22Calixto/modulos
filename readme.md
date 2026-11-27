@@ -48,5 +48,5 @@ Acesse o material de cada módulo nos links abaixo:
 ---
 
 ## 📩 Aluno
-* **E-mail:** ruth.xavier@pe.senac.br
-* **LinkedIn:** [linkedin.com/ruthxavier](https://linkedin.com/ruthxavier)
+* **E-mail:** miguelff0925@gmail.com
+* **LinkedIn:** 
